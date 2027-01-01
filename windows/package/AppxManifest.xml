@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" IgnorableNamespaces="uap rescap">
-  <Identity Name="MozaCreator.MozaTwoStep" Publisher="CN=4F159005-4F27-47FC-BF7D-B25C1CA5B5C2" Version="1.0.0.0" ProcessorArchitecture="x64" />
+  <Identity Name="MozaCreator.MozaTwo-StepEquations" Publisher="CN=4F159005-4F27-47FC-BF7D-B25C1CA5B5C2" Version="1.0.0.0" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>Moza Two-Step Equations</DisplayName>
     <PublisherDisplayName>Moza Creator</PublisherDisplayName>

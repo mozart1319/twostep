@@ -1,0 +1,1 @@
+This folder holds the WebView2 host and MSIX build script for Moza Two-Step Equations. The manifest identity is aligned to the reserved identity MozaCreator.MozaTwoStep (Moza Two-Step Equations). Build with .github/workflows/build-msix.yml (workflow_dispatch) on a Windows runner.

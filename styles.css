@@ -1,0 +1,175 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;padding:0;background:#eff4fe;color:#172554;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.app{max-width:1500px;margin:0 auto;padding:18px}
+.topbar{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.topbar h1{margin:0;font-size:30px;color:#1d4ed8}
+.tagline{margin:4px 0 0;font-size:15px;color:#3f529e}
+.price{font-weight:700;background:#dbeafe;border:1px solid #93b8fd;border-radius:999px;padding:7px 13px;color:#1d4ed8;font-size:14px}
+.layout{display:grid;grid-template-columns:360px 1fr;gap:16px;align-items:start}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid #c7d7f8;border-radius:14px;padding:16px;box-shadow:0 2px 10px rgba(30,64,175,.07)}
+.panel h2{margin:2px 0 12px;font-size:19px;color:#1d4ed8}
+.field{display:block;margin:0 0 12px;font-size:14px;font-weight:600;color:#26367a}
+.field input[type="text"],.field select{width:100%;margin-top:5px;padding:9px 10px;border:1px solid #a9c2f5;border-radius:9px;font:inherit;font-weight:400;background:#fff;color:#172554}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;font-weight:500;margin:5px 0;cursor:pointer}
+.check input{margin-top:3px;width:16px;height:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+button.primary{background:#2563eb;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:15px;font-weight:700;cursor:pointer}
+button.primary:disabled{background:#9db9f2;cursor:not-allowed}
+.error{background:#fef2f2;border:1px solid #fca5a5;color:#991b1b;border-radius:9px;padding:9px 11px;font-size:14px;margin:0 0 10px}
+.hint{font-size:13px;line-height:1.5;color:#54648f}
+.sheet{background:transparent}
+.sheet-page{background:#fff;margin:0 auto 18px;box-shadow:0 3px 16px rgba(23,37,84,.16);padding:12mm;position:relative;overflow:hidden}
+.sheet-page[data-paper="Letter"]{width:215.9mm;height:279.4mm}
+.sheet-page[data-paper="A4"]{width:210mm;height:297mm}
+.name-date{display:flex;gap:10mm;font-size:4.2mm;color:#334155;margin-bottom:6mm}
+.name-date .nd{flex:1;border-bottom:0.35mm solid #64748b;padding-bottom:1mm;min-height:8mm}
+.name-date .nd.date{flex:0 0 42mm}
+.page-head{margin-bottom:5mm}
+.head-title{font-size:6.5mm;color:#1d4ed8;font-weight:800;letter-spacing:.1mm}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm 7mm}
+.per-4 .problem-grid{gap:8mm 7mm}
+.per-4 .problem-number{font-size:11mm}
+.per-4 .problem-card{min-height:52mm}
+.per-6 .problem-number{font-size:9mm}
+.per-6 .problem-card{min-height:42mm}
+.per-9 .problem-grid{gap:4mm 6mm}
+.per-9 .problem-number{font-size:8mm}
+.per-9 .problem-card{min-height:30mm;padding:2.5mm 3mm}
+.problem-card{border:0.35mm solid #cbd5e1;border-radius:3mm;padding:3.5mm 4mm;min-height:42mm}
+.problem-top{display:flex;align-items:baseline;gap:3mm;margin-bottom:3mm}
+.problem-no{font-size:4.5mm;font-weight:700;color:#475569}
+.problem-number{font-family:"Segoe Print","Comic Sans MS",cursive;font-size:9mm;line-height:1;color:#172554;font-weight:700;letter-spacing:.2mm}
+.problem-number .op{color:#1d4ed8}
+.work-box{margin-top:2mm}
+.q-line{display:flex;align-items:flex-end;gap:2mm;margin-top:2.4mm;font-size:3.8mm;color:#334155}
+.q-label{font-weight:700;white-space:nowrap}
+.row-value{flex:1;border-bottom:0.3mm solid #64748b;min-height:6mm;padding:0 1mm}
+.row-value.filled{border-bottom-color:#93c5fd;color:#b91c1c;font-weight:700}
+.money-row{display:flex;flex-wrap:wrap;gap:2.2mm;align-items:center;margin-top:2mm;min-height:12mm}
+.coin{border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;border:0.35mm solid #475569;color:#1e293b;background:#e2e8f0;flex:0 0 auto}
+.coin-penny{width:11mm;height:11mm;background:#f3c49b;border-color:#92400e;font-size:3.6mm}
+.coin-nickel{width:12mm;height:12mm;background:#dbeafe;border-color:#475569;font-size:3.6mm}
+.coin-dime{width:9.5mm;height:9.5mm;background:#e0e7ff;border-color:#475569;font-size:3.2mm}
+.coin-quarter{width:13mm;height:13mm;background:#fef9c3;border-color:#854d0e;font-size:3.8mm}
+.bill{display:inline-flex;align-items:center;justify-content:center;border:0.4mm solid #166534;background:#dcfce7;color:#14532d;font-weight:800;border-radius:1mm;padding:2mm 4mm;font-size:4.5mm;letter-spacing:.2mm}
+.bill-five{background:#bbf7d0}.bill-ten{background:#a7f3d0}.bill-twenty{background:#86efac}
+.per-4 .coin-penny,.per-4 .coin-nickel,.per-4 .coin-quarter{width:14mm;height:14mm}
+.per-9 .coin-penny,.per-9 .coin-nickel,.per-9 .coin-quarter{width:9mm;height:9mm}
+.per-9 .bill{font-size:3.6mm;padding:1.2mm 2.5mm}
+.chart-error{background:#fef2f2;border:1px solid #fca5a5;color:#991b1b;border-radius:10px;padding:14px;font-size:15px}
+@media print{
+  body{background:#fff}
+  .app{max-width:none;margin:0;padding:0}
+  .no-print{display:none!important}
+  .layout{display:block}
+  .preview-panel{border:0;box-shadow:none;padding:0;background:transparent}
+  .sheet-page{box-shadow:none;margin:0;padding:12mm;page-break-after:always;break-after:page}
+  .sheet-page:last-child{page-break-after:auto;break-after:auto}
+}
+
+.round-note{margin-top:3mm;font-size:3.8mm;color:#334155}
+
+.seq-grid{display:grid;grid-template-columns:1fr;gap:5mm}
+.seq-card{min-height:0;padding:3.5mm 4mm}
+.seq-label{font-size:7mm}
+.seq-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1.5mm;margin-top:3mm}
+.seq-cell{display:inline-flex;align-items:flex-end;justify-content:center;min-width:14mm;min-height:9mm;padding:0 1mm;border-bottom:0.35mm solid #64748b;font-family:"Segoe Print","Comic Sans MS",cursive;font-size:7mm;font-weight:700;color:#172554}
+.seq-cell.filled{border-bottom-color:#93c5fd;color:#b91c1c}
+.seq-arrow{font-size:6mm;font-weight:700;color:#475569;padding-bottom:1mm}
+.per-9 .seq-grid{gap:3mm}
+.per-9 .seq-cell{font-size:6mm;min-width:12mm;min-height:8mm}
+.per-9 .seq-label{font-size:6mm}
+.per-4 .seq-cell{font-size:8mm;min-width:16mm}
+
+.seq-cell.given{color:#172554;border-bottom-color:#93c5fd}
+
+/* DecimalAdd vertical addition */
+.add-card{min-height:0}
+.add-label{font-size:6mm}
+.add-table{display:grid;align-items:center;justify-content:center;margin:1mm auto 0;width:max-content;max-width:100%}
+.add-table.cols-2{grid-template-columns:8mm 11mm 11mm}
+.add-table.cols-3{grid-template-columns:8mm 11mm 11mm 11mm}
+.add-table.cols-4{grid-template-columns:8mm 11mm 11mm 11mm 11mm}
+.add-cell{display:inline-flex;align-items:center;justify-content:center;font-family:"Segoe Print","Comic Sans MS",cursive;font-size:8mm;font-weight:700;color:#172554;line-height:1.15;min-height:9mm;text-align:center}
+.add-cell.mono{font-family:Consolas,"Courier New",monospace}
+.sign-cell{font-size:8mm;color:#475569}
+.carry-cell{font-size:5mm;min-height:7mm;border:0.3mm dashed #94a3b8;border-radius:1.2mm;color:#b91c1c;background:#fff7f7}
+.carry-cell.filled{border-style:solid;border-color:#fca5a5}
+.digit-cell{min-height:10mm}
+.sum-cell{border-bottom:0.35mm solid #64748b;min-height:10mm}
+.sum-cell.filled{color:#b91c1c;border-bottom-color:#93c5fd}
+.add-separator{grid-column:2/-1;border-top:0.45mm solid #172554;height:0;margin:.6mm 0}
+.per-4 .add-cell{font-size:9.5mm;min-height:11mm}
+.per-4 .carry-cell{font-size:6mm;min-height:8mm}
+.per-4 .digit-cell,.per-4 .sum-cell{min-height:12mm}
+.per-6 .add-cell{font-size:8mm}
+.per-9 .add-card{padding:2.5mm 3mm}
+.per-9 .add-label{font-size:5mm}
+.per-9 .add-cell{font-size:6.5mm;min-height:7.5mm}
+.per-9 .carry-cell{font-size:4.5mm;min-height:6mm}
+.per-9 .digit-cell,.per-9 .sum-cell{min-height:8.5mm}
+.per-9 .add-table.cols-2{grid-template-columns:6mm 9mm 9mm}
+.per-9 .add-table.cols-3{grid-template-columns:6mm 9mm 9mm 9mm}
+.per-9 .add-table.cols-4{grid-template-columns:6mm 9mm 9mm 9mm 9mm}
+.per-4 .add-label,.per-6 .add-label{font-size:5.5mm;white-space:nowrap}
+.add-label{white-space:nowrap}
+
+/* DecimalAdd */
+.decimal-card{min-height:34mm}
+.decimal-label{font-size:5.5mm}
+.time-row{display:flex;align-items:center;gap:4mm;margin-top:3mm;font-size:5mm;color:#172554}
+.time-label{flex:0 0 28mm;font-weight:700;color:#334155}
+.time-value{flex:1;border-bottom:0.35mm solid #64748b;min-height:9mm;padding:0 1mm;font-family:"Segoe Print","Comic Sans MS",cursive;font-size:7mm;font-weight:700}
+.time-value.filled{border-bottom-color:#93c5fd;color:#b91c1c}
+.per-4 .time-row{font-size:6mm}
+.per-9 .decimal-card{min-height:26mm;padding:2.5mm 3mm}
+.per-9 .time-value{font-size:6mm;min-height:7mm}
+.per-9 .time-row{margin-top:1.8mm}
+.decimal-eq{font-size:28px;line-height:1.5;font-family:ui-monospace,Menlo,Consolas,monospace;padding:8px 4px}
+.decimal-answer{min-width:3.2em;display:inline-block}
+.decimal-answer.filled{font-weight:700}
+
+/* legacy worksheet */
+.conv-card{min-height:34mm}
+.conv-label{flex:0 0 24mm}
+.conv-value{font-size:6mm}
+.per-9 .conv-card{min-height:26mm;padding:2.5mm 3mm}
+.per-9 .conv-value{font-size:5mm;min-height:7mm}
+
+/* legacy worksheet shapes */
+.shape-box{display:flex;justify-content:center;align-items:center;margin:1mm 0 2mm}
+.shape-box svg{height:29mm;width:auto;max-width:100%}
+.per-6 .shape-box svg{height:23mm}
+.per-9 .shape-box svg{height:16.5mm}
+.sheet-page .area-label{font-size:6.2mm;line-height:1.15;white-space:nowrap}
+.per-4 .sheet-page .area-label{font-size:7mm}
+.area-answer{font-family:"Segoe Print","Comic Sans MS",cursive;font-size:6mm;color:#172554}
+.area-answer.filled{color:#b91c1c}
+.area-card{overflow:hidden}
+
+/* legacy worksheet */
+.equiv-box{display:flex;justify-content:center;align-items:center;margin:1mm 0 2mm}
+.equiv-box svg{height:26mm;width:auto;max-width:100%}
+.per-6 .equiv-box svg{height:21mm}
+.per-9 .equiv-box svg{height:15mm}
+.sheet-page .equiv-label{font-size:6mm;line-height:1.15;white-space:nowrap}
+.per-4 .sheet-page .equiv-label{font-size:6.8mm}
+.equiv-eq{font-family:"Segoe Print","Comic Sans MS",cursive;font-size:7mm;color:#172554;text-align:center;margin-top:1mm}
+.equiv-eq.filled{color:#b91c1c;font-weight:700}
+.per-9 .equiv-eq{font-size:5.5mm}
+.equiv-card{overflow:hidden}
+
+/* Exponents */
+.oo-card{min-height:34mm}
+.oo-label{font-size:4.2mm;letter-spacing:.1mm}
+.oo-eq{font-family:"Segoe Print","Comic Sans MS",cursive;font-size:8mm;font-weight:700;color:#172554;text-align:center;line-height:1.35;margin-top:4mm}
+.oo-eq.filled{color:#b91c1c}
+.per-4 .oo-eq{font-size:10mm}
+.per-4 .oo-card{min-height:44mm}
+.per-6 .oo-eq{font-size:8.5mm}
+.per-9 .oo-eq{font-size:7mm;margin-top:2mm}
+.per-9 .oo-card{min-height:26mm}
+.per-9 .oo-label{font-size:3.6mm}

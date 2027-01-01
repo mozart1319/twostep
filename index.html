@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moza Two-Step Equations - Printable Two-Step Equation Worksheets</title>
+<meta name="description" content="Make printable two-step equation worksheets offline: ax + b = c with positive numbers, negative numbers, or mixed. Optional answer key. Letter or A4. No account. USD 0.99 one-time purchase.">
+<link rel="icon" href="./assets/icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="./styles.css">
+<style id="pageRule">@page { size: Letter portrait; margin: 0; }</style>
+</head>
+<body>
+<main class="app">
+  <header class="topbar no-print">
+    <div>
+      <h1>Moza Two-Step Equations</h1>
+      <p class="tagline">Printable two-step equation practice - positive numbers, negatives, or mixed.</p>
+    </div>
+    <p class="price">USD 0.99 one-time purchase (Microsoft Store) - No subscription</p>
+  </header>
+  <div class="layout">
+    <section class="panel controls no-print" aria-labelledby="setupHeading">
+      <h2 id="setupHeading">1 - Problem type and layout</h2>
+      <label class="field" for="modeSelect">Problem type
+        <select id="modeSelect">
+          <option value="positive">Positive numbers only - ax + b = c</option>
+          <option value="negative">With negative numbers</option>
+          <option value="mixed" selected>Mixed - positive and negative numbers</option>
+        </select>
+      </label>
+      <div class="meta-grid">
+        <label class="field" for="seedInput">Seed
+          <input id="seedInput" type="text" maxlength="6" inputmode="numeric" value="2027">
+        </label>
+        <label class="field" for="perPageSelect">Problems per page
+          <select id="perPageSelect">
+            <option value="4" selected>4</option>
+            <option value="6">6</option>
+            <option value="9">9</option>
+          </select>
+        </label>
+      </div>
+      <label class="field" for="paperSelect">Paper
+        <select id="paperSelect">
+          <option value="Letter" selected>US Letter</option>
+          <option value="A4">A4</option>
+        </select>
+      </label>
+      <label class="check" for="headerCheck"><input id="headerCheck" type="checkbox" checked> Name and date line on each page</label>
+      <label class="check" for="answerKeyCheck"><input id="answerKeyCheck" type="checkbox" checked> Answer key pages at the end</label>
+      <p id="formError" class="error" hidden></p>
+      <p id="sheetInfo" class="hint"></p>
+      <p class="hint">Same seed and settings always make the same worksheet. Every problem is a two-step equation such as 3x + 5 = 23 (answer x = 6), with a blank for x. Positive-number problems use a positive coefficient, constant and solution. Negative-number problems include a negative constant, a negative coefficient, or a negative solution. Print at 100% (Actual size) on US Letter or A4 portrait. Nothing is uploaded or saved; reloading starts again.</p>
+    </section>
+    <section class="panel preview-panel" aria-labelledby="printHeading">
+      <div class="no-print">
+        <h2 id="printHeading">2 - Print</h2>
+        <div class="row"><button id="printBtn" class="primary" type="button">Print / Save as PDF</button></div>
+        <p class="hint">Print at 100%. The preview below is exactly what prints.</p>
+      </div>
+      <div id="sheet" class="sheet" data-paper="Letter"></div>
+      <p class="hint no-print">Preview below is exactly what prints. Long worksheets continue on page 2 and beyond.</p>
+    </section>
+  </div>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
